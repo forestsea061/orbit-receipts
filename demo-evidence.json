@@ -1,0 +1,29 @@
+{
+  "id": "5746d90f",
+  "title": "mcp-server-audit-v2",
+  "amount": "10",
+  "buyer": "GBFKJNINEG56O2QXSRLAYPA556K4VQT3A2SHOJSP75KF6Z3CZDIK5LWN",
+  "escrow": "GAZOXBF37YKVGWGESXCVS5NJR4R3VGWS6TRZAZTAEDV2SCNMDJNS2A3J",
+  "worker": "GATZ2OSUTJJYXPWVDFX5AHRJB64DSCXZHFYIANKJSF3LAOMYQYZ3Q2W6",
+  "created": "2026-12-15T07:36:58.341Z",
+  "receipt": {
+    "id": "5746d90f",
+    "title": "mcp-server-audit-v2",
+    "amount": "10",
+    "buyer": "GBFKJNINEG56O2QXSRLAYPA556K4VQT3A2SHOJSP75KF6Z3CZDIK5LWN",
+    "escrow": "GAZOXBF37YKVGWGESXCVS5NJR4R3VGWS6TRZAZTAEDV2SCNMDJNS2A3J",
+    "worker": "GATZ2OSUTJJYXPWVDFX5AHRJB64DSCXZHFYIANKJSF3LAOMYQYZ3Q2W6",
+    "created": "2026-12-15T07:36:58.341Z"
+  },
+  "receiptHash": "408836cfecf019ab5e7ba671dccb6970d3fe3a8186e10612e144ce6d4705e8bc",
+  "lockTx": "abcf768c7ef04f2eb051e7683e6d8ddd877b3f2094de409b115fd980925845a4",
+  "completion": {
+    "job": "5746d90f",
+    "receiptHash": "408836cfecf019ab5e7ba671dccb6970d3fe3a8186e10612e144ce6d4705e8bc",
+    "delivered": "2026-12-15T07:37:04.314Z",
+    "verdict": "accepted"
+  },
+  "completionHash": "66288ce50f8771c8fa1c3c05a6d44314b5661ef0dcbb635dec8ddb7bf57fc413",
+  "releaseTx": "f7404f36fa7c767e6f05d409a70f2e78dcf4141baf58c25781fe01be59ef06c5",
+  "status": "released"
+}

@@ -1,0 +1,33 @@
+{
+  "v": 2,
+  "id": "ed486fb9",
+  "title": "orbit-presign-refund",
+  "amount": "5",
+  "buyer": "GBFKJNINEG56O2QXSRLAYPA556K4VQT3A2SHOJSP75KF6Z3CZDIK5LWN",
+  "escrow": "GAZOXBF37YKVGWGESXCVS5NJR4R3VGWS6TRZAZTAEDV2SCNMDJNS2A3J",
+  "worker": "GATZ2OSUTJJYXPWVDFX5AHRJB64DSCXZHFYIANKJSF3LAOMYQYZ3Q2W6",
+  "created": "2026-12-15T07:54:23.996Z",
+  "deadline": "2026-12-15T07:54:23.997Z",
+  "deliverable": null,
+  "receipt": {
+    "v": 2,
+    "id": "ed486fb9",
+    "title": "orbit-presign-refund",
+    "amount": "5",
+    "buyer": "GBFKJNINEG56O2QXSRLAYPA556K4VQT3A2SHOJSP75KF6Z3CZDIK5LWN",
+    "escrow": "GAZOXBF37YKVGWGESXCVS5NJR4R3VGWS6TRZAZTAEDV2SCNMDJNS2A3J",
+    "worker": "GATZ2OSUTJJYXPWVDFX5AHRJB64DSCXZHFYIANKJSF3LAOMYQYZ3Q2W6",
+    "created": "2026-12-15T07:54:23.996Z",
+    "deadline": "2026-12-15T07:54:23.997Z",
+    "deliverable": null
+  },
+  "receiptHash": "0c65a63cbac9ad511aeccb7fccbf1563cbc3fa85230f64bc3a29527a6eb8c665",
+  "buyerSig": "RLot3JVKIiZrhqlHfVNRxBLHL4ndL5URiEKDctH234Ve31QXN5wqpLTIVl+oMODDn2rm4t1qCekuIzV+5s8HBQ==",
+  "acceptanceSig": "FiIpwXOrKnwOvJ6i5zUtwfQti8++owN5P/Gtm8oO6quLAdjCWwFkazCoF0G+pC0hkq5sdZnxHKy8mscscKFcCA==",
+  "multisig": true,
+  "status": "refunded",
+  "lockTx": "496c86d3342da954108bcbd657ec4531395b1117af628eaa112473545d7fd6fb",
+  "refundPresignXdr": "AAAAAgAAAAAy64S7/hVTWMSVxVl1qY8juprS9OOQZmAg66kJrBpbLQAAAGQAX4HxAAAACwAAAAEAAAAAayDyLwAAAAAAAAAAAAAAAwxlpjy6ya1RGuzLf8y/FWPLw/qFIw9kvDopUnpuuMZlAAAAAQAAAAAAAAABAAAAAEqktQ0hu+dqF5RWDDwd75XKwnsGpHcmT/9UX2diyNCuAAAAAAAAAAAC+vCAAAAAAAAAAAKsGlstAAAAQF1PJauO30e0MzOa5yOIsHR0D+vq1mozji7rtrU2O/gBxNZlCGIiT00bzCo4YTXf85NOVknUdB8e35ZXhrRk1Q9iyNCuAAAAQFd2UgQ/hYBEfa7Vbv9k8OIvkpVzqnXKkWWs0TvZAHSze6jnLrmFzwTR/9CFtYR6S3oZFxn7UMg00lgcCcHiYA0=",
+  "refundTx": "da9cd6f0504d366f24ad44dfe79c909cf9ee68174e85f1754b9e8eab6b764727",
+  "refundViaPresign": true
+}

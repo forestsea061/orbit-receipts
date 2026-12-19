@@ -1,0 +1,40 @@
+{
+  "v": 2,
+  "id": "2768d918",
+  "title": "orbit-v2-multisig",
+  "amount": "10",
+  "buyer": "GBFKJNINEG56O2QXSRLAYPA556K4VQT3A2SHOJSP75KF6Z3CZDIK5LWN",
+  "escrow": "GAZOXBF37YKVGWGESXCVS5NJR4R3VGWS6TRZAZTAEDV2SCNMDJNS2A3J",
+  "worker": "GATZ2OSUTJJYXPWVDFX5AHRJB64DSCXZHFYIANKJSF3LAOMYQYZ3Q2W6",
+  "created": "2026-12-15T07:54:41.442Z",
+  "deadline": "2026-12-16T07:54:41.442Z",
+  "deliverable": null,
+  "receipt": {
+    "v": 2,
+    "id": "2768d918",
+    "title": "orbit-v2-multisig",
+    "amount": "10",
+    "buyer": "GBFKJNINEG56O2QXSRLAYPA556K4VQT3A2SHOJSP75KF6Z3CZDIK5LWN",
+    "escrow": "GAZOXBF37YKVGWGESXCVS5NJR4R3VGWS6TRZAZTAEDV2SCNMDJNS2A3J",
+    "worker": "GATZ2OSUTJJYXPWVDFX5AHRJB64DSCXZHFYIANKJSF3LAOMYQYZ3Q2W6",
+    "created": "2026-12-15T07:54:41.442Z",
+    "deadline": "2026-12-16T07:54:41.442Z",
+    "deliverable": null
+  },
+  "receiptHash": "3eb9c0338af6f857b7faeb185d3a77b431bb7fd9c85b916f971df83dce08d3a2",
+  "buyerSig": "uqvppTdNmgIcz1IQKAkwUI+kNDEpxusZfRs7cVhiWkQZOZPT0uIaaSfqafdO6NIqOjXmokFars/7mkX5Yzs5CA==",
+  "acceptanceSig": "wg30iYKdNW5HfxVOEZnfCdVspi/rRu1TqPmqy+zb/yb4jxYvFM8/Xz00dkmaeP7cSvQ/uxFoKRhNDKy8x3YtDw==",
+  "multisig": true,
+  "status": "released",
+  "lockTx": "9ead080b4d453a945865861b509ff94b78268cf5095b94f2912fa987b03ed61b",
+  "refundPresignXdr": "AAAAAgAAAAAy64S7/hVTWMSVxVl1qY8juprS9OOQZmAg66kJrBpbLQAAAGQAX4HxAAAADAAAAAEAAAAAayJDwQAAAAAAAAAAAAAAAz65wDOK9vhXt/rrGF06d7Qxu3/ZyFuRb5cd+D3OCNOiAAAAAQAAAAAAAAABAAAAAEqktQ0hu+dqF5RWDDwd75XKwnsGpHcmT/9UX2diyNCuAAAAAAAAAAAF9eEAAAAAAAAAAAKsGlstAAAAQHYLyS4lSjn21SFQyTY0j1LNBUlY9BehJ3YXj3QePSOtVAkqpdf64j0EBDS3cqHXUyGm08VvSoOyZ0Cis+ECyg1iyNCuAAAAQGBFOYaJ9dEPV2z9q7X/iftawNjXIF4Y0R63HMe4WeYrV34LwEWYohkPIvWNE0Wm3hFPLymlORI0M0L31zaqNQk=",
+  "completion": {
+    "job": "2768d918",
+    "receiptHash": "3eb9c0338af6f857b7faeb185d3a77b431bb7fd9c85b916f971df83dce08d3a2",
+    "delivered": "2026-12-15T07:54:49.042Z",
+    "verdict": "accepted"
+  },
+  "completionHash": "5062787269e9376bedcee6eb27fb9db822bedac54d555dbb9882689725d7260c",
+  "completionSig": "6MwH1wYH97Pgm1Maw8XzYl4jNm6I0WUdm2fDihx7Zsc6HVSOEHuVszgWftwMDS1H22AF7xVwWBMGpn6lxqAfAg==",
+  "releaseTx": "77d1626353b8d1b985f9dcdbf9e0192abe6358c74ec02a0d72ad2c9afff2b3e8"
+}

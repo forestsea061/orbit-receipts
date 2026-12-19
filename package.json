@@ -1,0 +1,28 @@
+{
+  "name": "orbit-receipts",
+  "version": "0.2.0",
+  "description": "Verifiable escrow receipts for agent jobs on Stellar",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "demo": "node src/orbit.mjs audit-evidence demo-evidence-v2.json",
+    "test": "node --test test/*.test.mjs",
+    "mcp": "node src/mcp.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.3.0"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/musebyforest/orbit-receipts"
+  }
+}
