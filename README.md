@@ -1,6 +1,6 @@
 # OrbitReceipts
 
-Public repo: https://github.com/musebyforest/orbit-receipts — built during Stellar Hacks: Full Orbit (Dec 14–29, 2026); commit history is the provenance record.
+Public repo: https://github.com/forestsea061/orbit-receipts — built during Stellar Hacks: Full Orbit (Dec 14–29, 2026); commit history is the provenance record.
 
 **Verifiable escrow receipts for agent jobs on Stellar.**
 
